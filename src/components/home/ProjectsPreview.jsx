@@ -2,7 +2,7 @@ import Button from "../common/Button.jsx";
 import Container from "../common/Container.jsx";
 import Reveal from "../common/Reveal.jsx";
 import SectionHeading from "../common/SectionHeading.jsx";
-import ProjectShowcase from "../projects/ProjectShowcase.jsx";
+import ProjectsCarousel from "../projects/ProjectsCarousel.jsx";
 
 export default function ProjectsPreview() {
   return (
@@ -13,8 +13,8 @@ export default function ProjectsPreview() {
             id="realisations-apercu"
             index="05"
             eyebrow="Réalisations"
-            title="Les projets, présentés en grand."
-            description="Chaque réalisation publiée est présentée avec un visuel, son type et une description validée."
+            title="Nos projets, en images."
+            description="Plateformes web développées par TAKADEV : réseau B2B, événementiel, billetterie, marketing d’influence, comptabilité et marketplace. Cliquez sur un projet pour voir toutes ses captures."
           />
           <Reveal delay={120} className="shrink-0">
             <Button to="/realisations" variant="ghost" arrow>
@@ -22,9 +22,9 @@ export default function ProjectsPreview() {
             </Button>
           </Reveal>
         </div>
-        <div className="mt-12 lg:mt-16">
-          <ProjectShowcase />
-        </div>
+        <Reveal className="mt-12 lg:mt-16">
+          <ProjectsCarousel />
+        </Reveal>
       </Container>
     </section>
   );

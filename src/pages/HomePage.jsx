@@ -6,6 +6,7 @@ import ClientsBand from "../components/home/ClientsBand.jsx";
 import Hero from "../components/home/Hero.jsx";
 import ProcessPreview from "../components/home/ProcessPreview.jsx";
 import ProjectsPreview from "../components/home/ProjectsPreview.jsx";
+import TrainingHighlight from "../components/home/TrainingHighlight.jsx";
 import ServicePreview from "../components/home/ServicePreview.jsx";
 import { company } from "../data/company.js";
 
@@ -45,6 +46,7 @@ export default function HomePage() {
       <Hero />
       <ClientsBand />
       <ServicePreview />
+      <TrainingHighlight />
       <AboutEditorial
         id="a-propos-apercu"
         index="02"

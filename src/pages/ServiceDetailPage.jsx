@@ -108,6 +108,13 @@ export default function ServiceDetailPage() {
               <p className="mt-3 leading-relaxed">
                 La demande ouverte depuis cette page reste rattachée à {service.title}.
               </p>
+              {service.slug === "formation-conseil" ? (
+                <div className="mt-6">
+                  <Button to="/formation" variant="ghost" arrow>
+                    Voir les domaines et formats de formation
+                  </Button>
+                </div>
+              ) : null}
               <div className="mx-auto mt-8 grid max-w-xl gap-3 sm:grid-cols-2">
                 <Button to={`/contact?service=${service.slug}`} arrow className="w-full">
                   Parlons de votre projet

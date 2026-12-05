@@ -9,9 +9,11 @@ const LegalNoticePage = lazy(() => import("./pages/LegalNoticePage.jsx"));
 const MethodPage = lazy(() => import("./pages/MethodPage.jsx"));
 const NotFoundPage = lazy(() => import("./pages/NotFoundPage.jsx"));
 const PrivacyPage = lazy(() => import("./pages/PrivacyPage.jsx"));
+const ProjectDetailPage = lazy(() => import("./pages/ProjectDetailPage.jsx"));
 const ProjectsPage = lazy(() => import("./pages/ProjectsPage.jsx"));
 const ServiceDetailPage = lazy(() => import("./pages/ServiceDetailPage.jsx"));
 const ServicesPage = lazy(() => import("./pages/ServicesPage.jsx"));
+const TrainingPage = lazy(() => import("./pages/TrainingPage.jsx"));
 
 export default function App() {
   return (
@@ -21,7 +23,9 @@ export default function App() {
         <Route path="a-propos" element={<AboutPage />} />
         <Route path="services" element={<ServicesPage />} />
         <Route path="services/:slug" element={<ServiceDetailPage />} />
+        <Route path="formation" element={<TrainingPage />} />
         <Route path="realisations" element={<ProjectsPage />} />
+        <Route path="realisations/:id" element={<ProjectDetailPage />} />
         <Route path="methode" element={<MethodPage />} />
         <Route path="contact" element={<ContactPage />} />
         <Route path="mentions-legales" element={<LegalNoticePage />} />

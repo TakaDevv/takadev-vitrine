@@ -8,6 +8,7 @@ const publicPaths = [
   "/a-propos",
   "/services",
   ...services.map((service) => `/services/${service.slug}`),
+  "/formation",
   "/realisations",
   "/methode",
   "/contact",
